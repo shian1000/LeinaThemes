@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "Tuba",
+  "name": "Tuba",
+  "version": 1,
+  "brightness": "dark",
+  "palette": {
+    "background": "#030303",
+    "surface": "#181818",
+    "surfaceHigh": "#212121",
+    "chip": "#272727",
+    "accent": "#FF0033",
+    "onAccent": "#FFFFFF",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#AAAAAA",
+    "badge": "#3EA6FF",
+    "divider": "#1AFFFFFF",
+    "navBar": "#0F0F0F",
+    "snackBackground": "#F1F1F1",
+    "snackForeground": "#0F0F0F",
+    "coverColors": [
+      "#B3001B",
+      "#4B2C8C",
+      "#0F5C8C",
+      "#1B7A50",
+      "#A34700",
+      "#7A1F5C",
+      "#2E3B8C",
+      "#8C6A00"
+    ],
+    "likedGradient": [
+      "#FF2E63",
+      "#7B3FE4"
+    ]
+  }
+}

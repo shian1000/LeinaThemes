@@ -57,6 +57,25 @@
         ],
         "rounded": true
       }
+    },
+    {
+      "format": 1,
+      "id": "Tuba",
+      "name": "Tuba",
+      "author": "shian1000",
+      "version": 1,
+      "brightness": "dark",
+      "preview": {
+        "background": "#030303",
+        "border": "#1AFFFFFF",
+        "colors": [
+          "#FF0033",
+          "#FFFFFF",
+          "#B3001B",
+          "#4B2C8C"
+        ],
+        "rounded": true
+      }
     }
   ]
 }
