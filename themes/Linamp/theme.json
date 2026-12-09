@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Linamp",
   "name": "Linamp",
-  "version": 1,
+  "version": 2,
   "brightness": "dark",
   "fontFamily": "PixelifySans",
   "fonts": [
@@ -52,6 +52,8 @@
     "uppercaseTitles": true,
     "grooveSlider": true,
     "ledToggles": true,
-    "panelFirst": true
+    "panelFirst": true,
+    "playlistRows": true,
+    "thinMiniPlayer": true
   }
 }
