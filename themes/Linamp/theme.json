@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "Linamp",
+  "name": "Linamp",
+  "version": 1,
+  "brightness": "dark",
+  "fontFamily": "PixelifySans",
+  "fonts": [
+    "PixelifySans.ttf"
+  ],
+  "lcdFont": {
+    "fontFamily": "DSEG7Classic",
+    "fonts": [
+      "DSEG7Classic-Bold.ttf"
+    ]
+  },
+  "license": "OFL.txt",
+  "palette": {
+    "background": "#0B0B10",
+    "surface": "#23232F",
+    "surfaceHigh": "#2C2C3A",
+    "chip": "#3A3A4C",
+    "accent": "#00E000",
+    "onAccent": "#001A00",
+    "textPrimary": "#E2E2EA",
+    "textSecondary": "#3CCB3C",
+    "badge": "#D8B848",
+    "divider": "#2E2E40",
+    "navBar": "#16161F",
+    "snackBackground": "#23232F",
+    "snackForeground": "#00E000",
+    "coverColors": [
+      "#2C2C3A",
+      "#0A3A0A",
+      "#1A1A6E",
+      "#4A3F1A",
+      "#3A3A4C",
+      "#0F5A0F",
+      "#2A2A8C",
+      "#5C4A12"
+    ],
+    "likedGradient": [
+      "#1A1AC6",
+      "#00E000"
+    ],
+    "lcdBackground": "#000000",
+    "lcdForeground": "#00E000",
+    "rounded": false,
+    "bevel": true,
+    "panelHeaders": true,
+    "gripHeaders": true,
+    "uppercaseTitles": true,
+    "grooveSlider": true,
+    "ledToggles": true,
+    "panelFirst": true
+  }
+}
