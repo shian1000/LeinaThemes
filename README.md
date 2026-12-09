@@ -8,7 +8,8 @@ Downloadable themes for Leina Player (Ustawienia > Wygląd > Pobierz motyw).
 A theme is only data: colours (`#RRGGBB` or `#AARRGGBB`), a few look switches (`rounded`,
 `chamfered`, `panelHeaders`, `uppercaseTitles`, `bevel`, `gripHeaders`, `grooveSlider`, `ledToggles`,
 `panelFirst`, `playlistRows`, `thinMiniPlayer`), the full player's digital display (`lcdBackground`, `lcdForeground`, and its own
-font in `lcdFont`) and a font. Apps older than a switch just ignore it. Raise `version` in both files on
+font in `lcdFont`), the spectrum analyser's bars (`spectrumBars`: one colour or a bottom-to-top gradient,
+`spectrumPeak`) and a font. Apps older than a switch just ignore it. Raise `version` in both files on
 every change, so phones offer the update. `format` is the file format; an app that does not know
 it leaves the theme out.
 

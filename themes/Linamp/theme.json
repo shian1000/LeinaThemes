@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Linamp",
   "name": "Linamp",
-  "version": 2,
+  "version": 3,
   "brightness": "dark",
   "fontFamily": "PixelifySans",
   "fonts": [
@@ -45,6 +45,14 @@
     ],
     "lcdBackground": "#000000",
     "lcdForeground": "#00E000",
+    "spectrumBars": [
+      "#00B800",
+      "#30D800",
+      "#D8D000",
+      "#E87800",
+      "#E01800"
+    ],
+    "spectrumPeak": "#C8C8D0",
     "rounded": false,
     "bevel": true,
     "panelHeaders": true,
