@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Linamp",
   "name": "Linamp",
-  "version": 3,
+  "version": 4,
   "brightness": "dark",
   "fontFamily": "PixelifySans",
   "fonts": [
@@ -63,5 +63,14 @@
     "panelFirst": true,
     "playlistRows": true,
     "thinMiniPlayer": true
+  },
+  "suggestedSettings": {
+    "playerBackground": "solid",
+    "coverPanel": true,
+    "coverPanelParts": [
+      "lcd",
+      "spectrum",
+      "equalizer"
+    ]
   }
 }

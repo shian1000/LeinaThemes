@@ -6,7 +6,7 @@
       "id": "Lain",
       "name": "Lain",
       "author": "shian1000",
-      "version": 1,
+      "version": 2,
       "brightness": "dark",
       "preview": {
         "background": "#05080F",
@@ -82,7 +82,7 @@
       "id": "Linamp",
       "name": "Linamp",
       "author": "shian1000",
-      "version": 3,
+      "version": 4,
       "brightness": "dark",
       "preview": {
         "background": "#0B0B10",

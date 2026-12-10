@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Lain",
   "name": "Lain",
-  "version": 1,
+  "version": 2,
   "brightness": "dark",
   "fontFamily": "monospace",
   "palette": {
@@ -36,5 +36,8 @@
     ],
     "rounded": false,
     "panelHeaders": true
+  },
+  "suggestedSettings": {
+    "coverFilter": "lain"
   }
 }
