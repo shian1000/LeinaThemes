@@ -82,11 +82,11 @@
       "id": "Linamp",
       "name": "Linamp",
       "author": "shian1000",
-      "version": 4,
+      "version": 5,
       "brightness": "dark",
       "preview": {
         "background": "#0B0B10",
-        "border": "#3A3A4C",
+        "border": "#4A4A64",
         "colors": [
           "#00E000",
           "#E2E2EA",

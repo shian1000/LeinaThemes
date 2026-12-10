@@ -2,32 +2,33 @@
   "format": 1,
   "id": "Linamp",
   "name": "Linamp",
-  "version": 4,
+  "version": 5,
   "brightness": "dark",
-  "fontFamily": "PixelifySans",
+  "fontFamily": "LinampPixel",
   "fonts": [
-    "PixelifySans.ttf"
+    "LinampPixel.ttf",
+    "LinampPixel-Bold.ttf"
   ],
   "lcdFont": {
-    "fontFamily": "DSEG7Classic",
+    "fontFamily": "LinampDigits",
     "fonts": [
-      "DSEG7Classic-Bold.ttf"
+      "LinampDigits.ttf"
     ]
   },
   "license": "OFL.txt",
   "palette": {
     "background": "#0B0B10",
-    "surface": "#23232F",
-    "surfaceHigh": "#2C2C3A",
-    "chip": "#3A3A4C",
+    "surface": "#2B2B40",
+    "surfaceHigh": "#34344C",
+    "chip": "#4A4A64",
     "accent": "#00E000",
     "onAccent": "#001A00",
     "textPrimary": "#E2E2EA",
     "textSecondary": "#3CCB3C",
     "badge": "#D8B848",
-    "divider": "#2E2E40",
-    "navBar": "#16161F",
-    "snackBackground": "#23232F",
+    "divider": "#3A3A52",
+    "navBar": "#1E1E2E",
+    "snackBackground": "#2B2B40",
     "snackForeground": "#00E000",
     "coverColors": [
       "#2C2C3A",
@@ -53,6 +54,8 @@
       "#E01800"
     ],
     "spectrumPeak": "#C8C8D0",
+    "playlistCurrent": "#FFFFFF",
+    "playlistSelected": "#0000C6",
     "rounded": false,
     "bevel": true,
     "panelHeaders": true,
@@ -62,7 +65,8 @@
     "ledToggles": true,
     "panelFirst": true,
     "playlistRows": true,
-    "thinMiniPlayer": true
+    "thinMiniPlayer": true,
+    "windowTitleBar": true
   },
   "suggestedSettings": {
     "playerBackground": "solid",

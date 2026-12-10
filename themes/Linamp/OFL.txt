@@ -1,6 +1,16 @@
-Pixelify Sans (PixelifySans.ttf)
-================================
+Linamp Pixel (LinampPixel.ttf, LinampPixel-Bold.ttf) and Pixelify Sans (PixelifySans.ttf)
+==================================================================================
 Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)
+
+Linamp Pixel is a modified version of Pixelify Sans: its digits and most basic Latin letters
+redrawn with square corners (tools/build_linamp_pixel.py builds it from PixelifySans.ttf).
+
+
+Linamp Digits (LinampDigits.ttf)
+================================
+Copyright 2026 shian1000. Drawn by tools/build_linamp_digits.py.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1 (copied below).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
