@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Tuba",
   "name": "Tuba",
-  "version": 2,
+  "version": 4,
   "brightness": "dark",
   "palette": {
     "background": "#030303",
@@ -39,7 +39,9 @@
       "#FF0033",
       "#FF4E45"
     ],
-    "spectrumPeak": "#FFFFFF"
+    "spectrumPeak": "#FFFFFF",
+    "iconStyle": "outlined",
+    "iconWeight": 300
   },
   "suggestedSettings": {
     "playerBackground": "cover",

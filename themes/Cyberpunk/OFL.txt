@@ -1,4 +1,14 @@
+Rajdhani (Rajdhani-Regular.ttf, Rajdhani-SemiBold.ttf, Rajdhani-Bold.ttf)
+=========================================================================
 Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com).
+
+
+Share Tech Mono (ShareTechMono-Regular.ttf)
+===========================================
+Copyright (c) 2012, Carrois Type Design, Ralph du Carrois (post@carrois.com www.carrois.com), with Reserved Font Name 'Share'
+
+
+Both fonts are used unmodified.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Lain",
   "name": "Lain",
-  "version": 3,
+  "version": 6,
   "brightness": "dark",
   "fontFamily": "monospace",
   "palette": {
@@ -48,7 +48,8 @@
     "ledToggles": true,
     "playlistRows": true,
     "thinMiniPlayer": true,
-    "windowTitleBar": true
+    "iconStyle": "sharp",
+    "iconWeight": 200
   },
   "suggestedSettings": {
     "playerBackground": "solid",

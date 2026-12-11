@@ -7,7 +7,7 @@ Downloadable themes for Leina Player (Ustawienia > Wygląd > Pobierz motyw).
 
 A theme is only data: colours (`#RRGGBB` or `#AARRGGBB`), a few look switches (`rounded`,
 `chamfered`, `panelHeaders`, `uppercaseTitles`, `bevel`, `gripHeaders`, `grooveSlider`, `ledToggles`,
-`panelFirst`, `playlistRows`, `thinMiniPlayer`, `windowTitleBar`), the full player's digital display (`lcdBackground`, `lcdForeground`, and its own
+`panelFirst`, `playlistRows`, `thinMiniPlayer`, `windowTitleBar`), the app's icons (`iconStyle`: `filled` — Material Icons —, or the Material Symbols `outlined`, `rounded`, `sharp`, with `iconWeight` 100–700 and `iconFill`), the full player's digital display (`lcdBackground`, `lcdForeground`, and its own
 font in `lcdFont`), the spectrum analyser's bars (`spectrumBars`: one colour or a bottom-to-top gradient,
 `spectrumPeak`) and a font. Apps older than a switch just ignore it. Raise `version` in both files on
 every change, so phones offer the update.
@@ -20,7 +20,8 @@ app lists the ones that differ when the theme is picked and changes only those t
 ticked; values it doesn't know are skipped. `format` is the file format; an app that does not know
 it leaves the theme out.
 
-The Rajdhani font in `themes/Cyberpunk/` is under the SIL Open Font License 1.1 (`OFL.txt` there).
+The Rajdhani and Share Tech Mono (the display's digits) fonts in `themes/Cyberpunk/` are under the SIL Open
+Font License 1.1 (`OFL.txt` there).
 
 The Pixelify Sans and DSEG7 Classic fonts in `themes/Linamp/` are under the SIL Open Font License
 1.1 (`OFL.txt` there), and so is Linamp Pixel, the theme's font: Pixelify Sans with square-cornered
