@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Cyberpunk",
   "name": "Cyberpunk",
-  "version": 1,
+  "version": 2,
   "brightness": "dark",
   "fontFamily": "Rajdhani",
   "fonts": [
@@ -43,6 +43,26 @@
     "rounded": false,
     "chamfered": true,
     "panelHeaders": true,
-    "uppercaseTitles": true
+    "uppercaseTitles": true,
+    "lcdBackground": "#05080A",
+    "lcdForeground": "#5FE3E8",
+    "spectrumBars": [
+      "#1F6F73",
+      "#5FE3E8",
+      "#E0524A"
+    ],
+    "spectrumPeak": "#E0524A",
+    "playlistCurrent": "#E0524A",
+    "playlistSelected": "#3A1D20",
+    "ledToggles": true,
+    "playlistRows": true,
+    "windowTitleBar": true
+  },
+  "suggestedSettings": {
+    "playerBackground": "solid",
+    "coverFilter": "monochrome",
+    "coverFilterStrength": 0.5,
+    "monochromeColor": "#5FE3E8",
+    "coverPanel": true
   }
 }

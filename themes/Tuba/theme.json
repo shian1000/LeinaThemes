@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Tuba",
   "name": "Tuba",
-  "version": 1,
+  "version": 2,
   "brightness": "dark",
   "palette": {
     "background": "#030303",
@@ -31,6 +31,19 @@
     "likedGradient": [
       "#FF2E63",
       "#7B3FE4"
-    ]
+    ],
+    "lcdBackground": "#0F0F0F",
+    "lcdForeground": "#FFFFFF",
+    "spectrumBars": [
+      "#CC0029",
+      "#FF0033",
+      "#FF4E45"
+    ],
+    "spectrumPeak": "#FFFFFF"
+  },
+  "suggestedSettings": {
+    "playerBackground": "cover",
+    "coverFilter": "none",
+    "coverPanelStart": "cover"
   }
 }

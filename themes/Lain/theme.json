@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Lain",
   "name": "Lain",
-  "version": 2,
+  "version": 3,
   "brightness": "dark",
   "fontFamily": "monospace",
   "palette": {
@@ -35,9 +35,24 @@
       "#5CD6EB"
     ],
     "rounded": false,
-    "panelHeaders": true
+    "panelHeaders": true,
+    "lcdBackground": "#02050A",
+    "lcdForeground": "#5CD6EB",
+    "spectrumBars": [
+      "#145E73",
+      "#5CD6EB"
+    ],
+    "spectrumPeak": "#CDE6F0",
+    "playlistCurrent": "#FFFFFF",
+    "playlistSelected": "#0E3A5A",
+    "ledToggles": true,
+    "playlistRows": true,
+    "thinMiniPlayer": true,
+    "windowTitleBar": true
   },
   "suggestedSettings": {
-    "coverFilter": "lain"
+    "playerBackground": "solid",
+    "coverFilter": "lain",
+    "coverPanel": true
   }
 }
