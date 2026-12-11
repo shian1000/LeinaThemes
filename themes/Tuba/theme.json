@@ -2,7 +2,7 @@
   "format": 1,
   "id": "Tuba",
   "name": "Tuba",
-  "version": 4,
+  "version": 5,
   "brightness": "dark",
   "palette": {
     "background": "#030303",
@@ -46,6 +46,6 @@
   "suggestedSettings": {
     "playerBackground": "cover",
     "coverFilter": "none",
-    "coverPanelStart": "cover"
+    "coverPanel": false
   }
 }
